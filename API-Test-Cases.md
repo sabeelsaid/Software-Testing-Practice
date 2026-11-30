@@ -20,6 +20,12 @@ Excepted Result: Post ID should be 3.
 Actual Result: ID is 3.
 Status: Pass
 
+### API-TC-04: Get Invalid Post ID
+Endpoint: /posts/999
+Excepted Result: Post ID should be not found.
+Actual Result:HTTP 404 not found.
+Status: Pass
+
 ### API-TC-01: Get Invalid Post ID
 Endpoint: /posts/999
 Excepted Result:No Posts data should be returned.
